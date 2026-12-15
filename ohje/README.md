@@ -1,9 +1,9 @@
-Kokoelma laitteista
+Kokoelma käyttöohjeita
 
 
 ## Lista laitteista
 
-* [PrimaPress](PrimaPress/README.md)
+* [PrimaPress](primapress/README.md)
 
 
 
