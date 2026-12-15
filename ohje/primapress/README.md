@@ -4,7 +4,7 @@
 
 * [Koneen käynnistys](koneen-kaynnistys.html)
 
-* [Koneen käynnistys](koneen-kaynnistys.html)
+* [Moniohjelman ajo](moniohjelman-ajo.html)
 
 
 
